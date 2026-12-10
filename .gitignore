@@ -1,0 +1,5 @@
+ghidra_work/
+*.tmp*
+*.log
+*.zip
+TZ200V12.bin
